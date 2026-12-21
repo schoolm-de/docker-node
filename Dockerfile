@@ -1,4 +1,4 @@
-FROM node:26.15.0-alpine3.25
+FROM node:26.15.1-alpine3.25
 
 LABEL org.opencontainers.image.authors="Gordon Franke <info@nevalon.de>" \
   org.opencontainers.image.source="https://github.com/schoolm-de/docker-node"
